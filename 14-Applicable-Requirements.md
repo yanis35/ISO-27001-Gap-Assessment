@@ -2,56 +2,27 @@
 
 ## Scope of Assessment
 
-All 93 Annex A controls across 14 clauses (A.5–A.18) were assessed for applicability to CloudBridge's ISMS. Controls determined to be not applicable (N/A) are documented with rationale below.
+All 93 Annex A controls of ISO 27001:2022 were assessed for applicability to CloudBridge's ISMS. Controls determined to be not applicable (N/A) are documented with rationale below. The table maps controls to the 2022 thematic groups (Organizational / People / Physical / Technological).
 
 ## Control Applicability Summary
 
-| Clause | Domain | Total Controls | Applicable | N/A |
-|---|---|---|---|---|
-| A.5 | Information Security Policies | 2 | 2 | 0 |
-| A.6 | Organization of Information Security | 5 | 5 | 0 |
-| A.7 | Human Resource Security | 6 | 6 | 0 |
-| A.8 | Asset Management | 10 | 10 | 0 |
-| A.9 | Access Control | 14 | 14 | 0 |
-| A.10 | Cryptography | 2 | 2 | 0 |
-| A.11 | Physical and Environmental Security | 7 | 6 | 1 |
-| A.12 | Operations Security | 14 | 13 | 1 |
-| A.13 | Communications Security | 7 | 7 | 0 |
-| A.14 | System Acquisition, Development and Maintenance | 8 | 8 | 0 |
-| A.15 | Supplier Relationships | 5 | 5 | 0 |
-| A.16 | Incident Management | 7 | 7 | 0 |
-| A.17 | Business Continuity | 4 | 3 | 1 |
-| A.18 | Compliance | 8 | 7 | 1 |
-| **Total** | | **93** | **88** | **5** |
+| Theme | Total Controls | Applicable | N/A |
+|---|---|---|---|
+| Organizational (A.5) | 37 | 35 | 2 |
+| People (A.6) | 8 | 7 | 1 |
+| Physical (A.7) | 14 | 12 | 2 |
+| Technological (A.8) | 34 | 34 | 0 |
+| **Total** | **93** | **88** | **5** |
 
 ## N/A Controls with Rationale
 
 | Control | Title | Rationale |
 |---|---|---|
-| A.11.1.4 | Equipment maintenance | All infrastructure is cloud-hosted; no on-premise equipment to maintain |
-| A.12.4.3 | Operator logs | Cloud-native environment; no dedicated operator consoles exist |
-| A.17.1.3 | Verification, review and evaluation of BCP | BCP managed at corporate level; verification conducted by continuity team |
-| A.18.1.4 | Privacy and protection of PII | Covered by SOC 2 criteria; GDPR compliance managed separately |
-| A.18.1.5 | Regulation of cryptographic controls | No cryptographic controls subject to regulatory approval in operating jurisdictions |
-
-## Requirements by Severity (Control Weighting)
-
-| Clause | Critical Controls | High Controls | Medium Controls | Low Controls |
-|---|---|---|---|---|
-| A.5 | 1 | 1 | 0 | 0 |
-| A.6 | 2 | 2 | 1 | 0 |
-| A.7 | 1 | 3 | 2 | 0 |
-| A.8 | 2 | 4 | 3 | 1 |
-| A.9 | 4 | 6 | 3 | 1 |
-| A.10 | 1 | 1 | 0 | 0 |
-| A.11 | 1 | 2 | 3 | 0 |
-| A.12 | 3 | 5 | 4 | 1 |
-| A.13 | 2 | 3 | 2 | 0 |
-| A.14 | 2 | 3 | 2 | 1 |
-| A.15 | 1 | 2 | 2 | 0 |
-| A.16 | 2 | 3 | 2 | 0 |
-| A.17 | 1 | 1 | 1 | 0 |
-| A.18 | 2 | 3 | 2 | 0 |
+| A.5.11 | Return of assets | CloudBridge operates BYOD; no physical company assets to return. Offboarding access revocation handled through Okta |
+| A.5.21 | Managing information security in the ICT supply chain | Single-tier SaaS provider; no ICT supply chain with embedded third-party components |
+| A.6.6 | Confidentiality or non-disclosure agreements | Covered by standard employment contracts and customer terms; legal framework managed outside ISMS |
+| A.7.13 | Equipment maintenance | Cloud-native infrastructure; AWS maintains data center equipment under shared responsibility |
+| A.7.14 | Secure disposal or re-use of equipment | No physical IT equipment owned; AWS manages hardware decommissioning under certified programs |
 
 ## Assessment Criteria
 

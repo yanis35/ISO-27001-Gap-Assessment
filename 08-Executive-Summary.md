@@ -102,27 +102,25 @@ CloudBridge has developed a business continuity plan covering major disaster sce
 
 ---
 
-## Clause-by-Clause Compliance Summary
+## Findings by Clause
 
-| Clause | Domain | FI | PI | NI | NA | Total |
+| Clause | Domain | Critical | High | Medium | Low | Total |
 |---|---|---|---|---|---|---|
-| A.5 | Information Security Policies | 1 | 0 | 1 | 0 | 2 |
-| A.6 | Organization of Information Security | 0 | 1 | 2 | 0 | 3 |
-| A.7 | Human Resource Security | 1 | 1 | 1 | 0 | 3 |
-| A.8 | Asset Management | 0 | 2 | 2 | 0 | 4 |
-| A.9 | Access Control | 2 | 3 | 1 | 0 | 6 |
-| A.10 | Cryptography | 1 | 1 | 0 | 0 | 2 |
-| A.11 | Physical and Environmental Security | 1 | 1 | 0 | 0 | 2 |
-| A.12 | Operations Security | 3 | 3 | 1 | 0 | 7 |
-| A.13 | Communications Security | 1 | 1 | 1 | 0 | 3 |
-| A.14 | System Acquisition, Development and Maintenance | 2 | 1 | 0 | 1 | 4 |
-| A.15 | Supplier Relationships | 0 | 0 | 2 | 1 | 3 |
-| A.16 | Incident Management | 0 | 1 | 2 | 0 | 3 |
-| A.17 | Business Continuity | 0 | 0 | 2 | 1 | 3 |
-| A.18 | Compliance | 1 | 0 | 1 | 1 | 3 |
-| | **Total** | **13** | **15** | **16** | **4** | **48** |
-
-**Note:** The table above reflects clause-level groupings. The full assessment includes all 93 individual controls, with 35 FI, 32 PI, 21 NI, and 5 NA. The remaining controls beyond the 46 listed above are distributed within clause-level sub-controls.
+| A.5 | Information Security Policies | 1 | 1 | 0 | 0 | 2 |
+| A.6 | Organization of Information Security | 1 | 1 | 1 | 0 | 3 |
+| A.7 | Human Resource Security | 0 | 1 | 1 | 1 | 3 |
+| A.8 | Asset Management | 1 | 1 | 1 | 1 | 4 |
+| A.9 | Access Control | 1 | 2 | 2 | 1 | 6 |
+| A.10 | Cryptography | 0 | 1 | 1 | 0 | 2 |
+| A.11 | Physical and Environmental Security | 0 | 0 | 1 | 1 | 2 |
+| A.12 | Operations Security | 0 | 1 | 3 | 3 | 7 |
+| A.13 | Communications Security | 0 | 1 | 2 | 0 | 3 |
+| A.14 | System Acquisition, Development and Maintenance | 0 | 1 | 2 | 1 | 4 |
+| A.15 | Supplier Relationships | 0 | 1 | 1 | 1 | 3 |
+| A.16 | Incident Management | 0 | 1 | 1 | 1 | 3 |
+| A.17 | Business Continuity | 1 | 1 | 1 | 0 | 3 |
+| A.18 | Compliance | 0 | 1 | 1 | 1 | 3 |
+| | **Total** | **5** | **14** | **18** | **11** | **48** |
 
 ---
 

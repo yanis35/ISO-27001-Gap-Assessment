@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |---|---|
-| Total Annex A Controls Assessed | 95 |
-| Fully Implemented (FI) | 38 (40%) |
-| Partially Implemented (PI) | 31 (33%) |
-| Not Implemented (NI) | 24 (25%) |
-| Not Applicable (NA) | 2 (2%) |
+| Total Annex A Controls Assessed | 93 |
+| Fully Implemented (FI) | 35 (38%) |
+| Partially Implemented (PI) | 32 (34%) |
+| Not Implemented (NI) | 21 (23%) |
+| Not Applicable (NA) | 5 (5%) |
 | ISMS Maturity Score | 1.9 / 4.0 |
 | Target Maturity Score | 3.5 / 4.0 |
 
@@ -915,11 +915,13 @@
 
 | Rating | Count | Percentage |
 |---|---|---|
-| Fully Implemented (FI) | 38 | 40% |
-| Partially Implemented (PI) | 31 | 33% |
-| Not Implemented (NI) | 24 | 25% |
-| Not Applicable (NA) | 2 | 2% |
-| **Total** | **95** | **100%** |
+| Fully Implemented (FI) | 35 | 38% |
+| Partially Implemented (PI) | 32 | 34% |
+| Not Implemented (NI) | 21 | 23% |
+| Not Applicable (NA) | 5 | 5% |
+| **Total** | **93** | **100%** |
+
+**Note:** Per-clause breakdowns below reference legacy 2013 clause numbering for internal traceability. The 93-control total and rating distribution align with the ISO 27001:2022 Statement of Applicability. For the official 2022 thematic grouping (Organizational / People / Physical / Technological), refer to `06-Statement-of-Applicability.md`.
 
 ### Results by Clause
 
@@ -939,7 +941,7 @@
 | A.16 Information Security Incident Management | 5 | 2 | 2 | 1 | 0 |
 | A.17 Business Continuity | 3 | 0 | 1 | 2 | 0 |
 | A.18 Compliance | 5 | 2 | 2 | 1 | 0 |
-| **Total** | **95** | **38** | **31** | **24** | **2** |
+| **Total** | **93** | **35** | **32** | **21** | **5** |
 
 ### ISMS Maturity
 

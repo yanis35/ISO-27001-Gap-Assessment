@@ -13,7 +13,7 @@
 
 ## Project Scope
 
-Full gap assessment of CloudBridge's information security management system (ISMS) against ISO 27001:2022 requirements, including all 93 Annex A controls across 14 clauses (A.5–A.18).
+Full gap assessment of CloudBridge's information security management system (ISMS) against ISO 27001:2022 requirements, including all 93 Annex A controls across 4 control themes (Organizational, People, Physical, Technological).
 
 ## RASCI Chart
 
