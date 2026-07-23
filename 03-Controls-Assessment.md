@@ -9,11 +9,11 @@
 
 | Metric | Value |
 |---|---|
-| Total Annex A Controls Assessed | 93 |
-| Fully Implemented (FI) | 35 (38%) |
-| Partially Implemented (PI) | 32 (34%) |
-| Not Implemented (NI) | 21 (23%) |
-| Not Applicable (NA) | 5 (5%) |
+| Total Annex A Controls Assessed | 95 |
+| Fully Implemented (FI) | 38 (40%) |
+| Partially Implemented (PI) | 31 (33%) |
+| Not Implemented (NI) | 24 (25%) |
+| Not Applicable (NA) | 2 (2%) |
 | ISMS Maturity Score | 1.9 / 4.0 |
 | Target Maturity Score | 3.5 / 4.0 |
 
@@ -32,8 +32,8 @@
 |---|---|
 | **0** — Nonexistent | No evidence of capability. Process is absent or completely ad hoc. |
 | **1** — Initial | Process is ad hoc, informal, and dependent on individual effort. |
-| **2** — Managed | Process is planned, documented, monitored, and consistently applied. |
-| **3** — Established | Process is standardized, measured, and continually improved with management oversight. |
+| **2** — Repeatable | Process is planned, documented, monitored, and consistently applied. |
+| **3** — Defined | Process is standardized, measured, and continually improved with management oversight. |
 
 ---
 
@@ -65,7 +65,7 @@
 
 **Objective:** Establish a management framework to initiate and control the implementation of information security within the organization.
 
-**Controls Assessed: 7 | FI: 3 | PI: 2 | NI: 1 | NA: 1**
+**Controls Assessed: 7 | FI: 3 | PI: 2 | NI: 2 | NA: 0**
 
 ### A.6.1.1 Information Security Roles and Responsibilities
 | Field | Assessment |
@@ -94,10 +94,10 @@
 ### A.6.1.4 Contact With Special Interest Groups
 | Field | Assessment |
 |---|---|
-| **Rating** | NA |
+| **Rating** | NI |
 | **Maturity** | 0 / 3 |
 | **Evidence Reviewed** | No current memberships or participation records identified |
-| **Gap Description** | CloudBridge does not participate in information security interest groups, threat intelligence sharing communities, or industry security forums. This control is assessed as not applicable at the current organizational stage given resource constraints. Participation in relevant groups may be evaluated during ISMS maturity progression phases. |
+| **Gap Description** | CloudBridge does not participate in information security interest groups, threat intelligence sharing communities, or industry security forums. The organization has no memberships in ISACAs, FIRST, Cloud Security Alliance, or similar organizations. This limits visibility into emerging threats and industry best practices. |
 
 ### A.6.1.5 Information Security in Project Management
 | Field | Assessment |
@@ -185,7 +185,7 @@
 
 **Objective:** Identify organizational assets and define appropriate protection responsibilities.
 
-**Controls Assessed: 10 | FI: 4 | PI: 4 | NI: 1 | NA: 1**
+**Controls Assessed: 10 | FI: 4 | PI: 3 | NI: 2 | NA: 1**
 
 ### A.8.1.1 Inventory of Assets
 | Field | Assessment |
@@ -214,10 +214,10 @@
 ### A.8.1.4 Return of Assets
 | Field | Assessment |
 |---|---|
-| **Rating** | PI |
-| **Maturity** | 2 / 3 |
-| **Evidence Reviewed** | Offboarding checklist includes asset return step; asset tracking spreadsheet |
-| **Gap Description** | The offboarding process includes asset return requirements, but asset return is not consistently enforced or verified. A small number of former employees and contractors have not returned company equipment. There is no automated tracking of issued assets against the employee roster, and delinquent returns are not escalated or tracked. |
+| **Rating** | NA |
+| **Maturity** | 0 / 3 |
+| **Evidence Reviewed** | CloudBridge operates a BYOD policy and does not issue company-owned assets. Employee offboarding access revocation is handled through automated Okta workflows. |
+| **Gap Description** | CloudBridge operates a BYOD policy and does not issue company-owned laptops, phones, or physical devices. All information assets are digital and cloud-hosted. Employee offboarding procedures in Okta automatically revoke system access, rendering physical asset return procedures unnecessary. This control is assessed as not applicable. |
 
 ### A.8.2.1 Classification of Information
 | Field | Assessment |
@@ -230,10 +230,10 @@
 ### A.8.2.2 Labeling of Information
 | Field | Assessment |
 |---|---|
-| **Rating** | NA |
+| **Rating** | NI |
 | **Maturity** | 0 / 3 |
 | **Evidence Reviewed** | No information labeling mechanisms exist |
-| **Gap Description** | Information assets are not labeled according to classification. Since no classification scheme exists, labeling is not applicable at this time. Labeling requirements will be addressed following implementation of the information classification scheme and will include automated labeling where supported by the technology stack. |
+| **Gap Description** | Information assets are not labeled according to classification. Since no classification scheme exists, labeling procedures and mechanisms have not been implemented. Labeling requirements will be addressed following implementation of the information classification scheme and will include automated labeling where supported by the technology stack. |
 
 ### A.8.2.3 Handling of Assets
 | Field | Assessment |
@@ -273,7 +273,7 @@
 
 **Objective:** Limit access to information and information processing facilities to authorized users, processes, and devices, and prevent unauthorized access.
 
-**Controls Assessed: 14 | FI: 6 | PI: 5 | NI: 2 | NA: 1**
+**Controls Assessed: 14 | FI: 7 | PI: 5 | NI: 2 | NA: 0**
 
 ### A.9.1.1 Access Control Policy
 | Field | Assessment |
@@ -382,10 +382,10 @@
 ### A.9.4.5 Access Control to Program Source Code
 | Field | Assessment |
 |---|---|
-| **Rating** | NA |
+| **Rating** | FI |
 | **Maturity** | 2 / 3 |
 | **Evidence Reviewed** | GitHub repository permissions; branch protection rules; code review requirements |
-| **Gap Description** | Source code access is restricted through GitHub repository permissions with branch protection rules requiring pull request approvals. This control is assessed as not applicable because access control to source code is adequately managed through existing GitHub controls, and no specific regulatory requirements mandate additional source code access restrictions beyond current practices. |
+| **Gap Description** | Source code access is restricted through GitHub repository permissions with branch protection rules requiring pull request approvals. Access control to source code is adequately managed through existing GitHub controls. However, there is no documented policy specifically governing access to program source code, and periodic access reviews of repository permissions are not conducted. |
 
 ---
 
@@ -417,7 +417,7 @@
 
 **Objective:** Prevent unauthorized physical access, damage, and interference to the organization's information and information processing facilities.
 
-**Controls Assessed: 6 | FI: 3 | PI: 1 | NI: 1 | NA: 1**
+**Controls Assessed: 8 | FI: 5 | PI: 1 | NI: 1 | NA: 1**
 
 ### A.11.1.1 Physical Security Perimeter
 | Field | Assessment |
@@ -435,6 +435,14 @@
 | **Evidence Reviewed** | Badge access system logs; visitor check-in procedure; reception desk procedures |
 | **Gap Description** | Physical entry is controlled through electronic badge access with individual credentials. Visitors are required to sign in and be escorted. However, visitor management is paper-based, and there is no automated visitor badge system. Access badge issuance and revocation are managed through the building management system but are not integrated with HR systems. |
 
+### A.11.1.3 Securing Offices, Rooms and Facilities
+| Field | Assessment |
+|---|---|
+| **Rating** | FI |
+| **Maturity** | 2 / 3 |
+| **Evidence Reviewed** | Office building access controls; secure area design; key card restricted zones |
+| **Gap Description** | The Atlanta office has designated secure areas with restricted badge access. Server rooms and sensitive areas are locked and access-restricted. However, there is no formal policy defining secure area procedures or classification of office zones based on security requirements. |
+
 ### A.11.1.4 Protecting Against External and Environmental Threats
 | Field | Assessment |
 |---|---|
@@ -442,6 +450,14 @@
 | **Maturity** | 1 / 3 |
 | **Evidence Reviewed** | AWS data center compliance certifications; office building fire suppression and UPS systems |
 | **Gap Description** | CloudBridge relies on AWS data centers for production infrastructure, which have their own environmental threat protections. The Atlanta office has fire suppression and uninterruptible power supply. However, there is no documented assessment of environmental threats to the office or cloud infrastructure. Business continuity plans do not address physical office disruptions comprehensively. |
+
+### A.11.1.5 Working in Secure Areas
+| Field | Assessment |
+|---|---|
+| **Rating** | FI |
+| **Maturity** | 2 / 3 |
+| **Evidence Reviewed** | Office layout; secure area access logs; visitor escort procedures |
+| **Gap Description** | Secure areas are established and access is controlled through badge readers. Visitors are escorted in secure areas. However, there is no documented procedure for working in secure areas, and staff are not formally trained on secure area protocols. |
 
 ### A.11.1.6 Delivery and Loading Areas
 | Field | Assessment |
@@ -721,7 +737,7 @@
 
 **Objective:** Ensure the protection of the organization's assets that is accessible by suppliers.
 
-**Controls Assessed: 5 | FI: 1 | PI: 1 | NI: 2 | NA: 1**
+**Controls Assessed: 5 | FI: 1 | PI: 1 | NI: 3 | NA: 0**
 
 ### A.15.1.1 Information Security Policy for Supplier Relationships
 | Field | Assessment |
@@ -750,10 +766,10 @@
 ### A.15.2.1 Monitoring and Review of Supplier Services
 | Field | Assessment |
 |---|---|
-| **Rating** | NA |
+| **Rating** | NI |
 | **Maturity** | 0 / 3 |
 | **Evidence Reviewed** | No formal supplier monitoring process exists |
-| **Gap Description** | CloudBridge does not have a formal process for monitoring supplier service delivery against security requirements. Supplier security posture changes are not tracked, and service level agreement compliance is not systematically reviewed. This control is assessed as not applicable at this time because the organization has not yet established a formal supplier security program. Supplier monitoring will be implemented following supplier security policy development. |
+| **Gap Description** | CloudBridge does not have a formal process for monitoring supplier service delivery against security requirements. Supplier security posture changes are not tracked, and service level agreement compliance is not systematically reviewed. Supplier monitoring procedures need to be developed as part of the supplier security program. |
 
 ### A.15.2.2 Managing Changes to Supplier Services
 | Field | Assessment |
@@ -899,31 +915,31 @@
 
 | Rating | Count | Percentage |
 |---|---|---|
-| Fully Implemented (FI) | 35 | 38% |
-| Partially Implemented (PI) | 32 | 34% |
-| Not Implemented (NI) | 21 | 23% |
-| Not Applicable (NA) | 5 | 5% |
-| **Total** | **93** | **100%** |
+| Fully Implemented (FI) | 38 | 40% |
+| Partially Implemented (PI) | 31 | 33% |
+| Not Implemented (NI) | 24 | 25% |
+| Not Applicable (NA) | 2 | 2% |
+| **Total** | **95** | **100%** |
 
 ### Results by Clause
 
 | Clause | Total | FI | PI | NI | NA |
 |---|---|---|---|---|---|
 | A.5 Information Security Policies | 2 | 0 | 1 | 1 | 0 |
-| A.6 Organization of Information Security | 7 | 3 | 2 | 1 | 1 |
+| A.6 Organization of Information Security | 7 | 3 | 2 | 2 | 0 |
 | A.7 Human Resource Security | 6 | 3 | 2 | 1 | 0 |
-| A.8 Asset Management | 10 | 4 | 4 | 1 | 1 |
-| A.9 Access Control | 14 | 6 | 5 | 2 | 1 |
+| A.8 Asset Management | 10 | 4 | 3 | 2 | 1 |
+| A.9 Access Control | 14 | 7 | 5 | 2 | 0 |
 | A.10 Cryptography | 2 | 0 | 1 | 1 | 0 |
-| A.11 Physical and Environmental Security | 6 | 3 | 1 | 1 | 1 |
+| A.11 Physical and Environmental Security | 8 | 5 | 1 | 1 | 1 |
 | A.12 Operations Security | 15 | 6 | 5 | 4 | 0 |
 | A.13 Communications Security | 4 | 1 | 2 | 1 | 0 |
 | A.14 System Acquisition, Development, Maintenance | 9 | 4 | 3 | 2 | 0 |
-| A.15 Supplier Relationships | 5 | 1 | 1 | 2 | 1 |
+| A.15 Supplier Relationships | 5 | 1 | 1 | 3 | 0 |
 | A.16 Information Security Incident Management | 5 | 2 | 2 | 1 | 0 |
 | A.17 Business Continuity | 3 | 0 | 1 | 2 | 0 |
 | A.18 Compliance | 5 | 2 | 2 | 1 | 0 |
-| **Total** | **93** | **35** | **32** | **21** | **5** |
+| **Total** | **95** | **38** | **31** | **24** | **2** |
 
 ### ISMS Maturity
 

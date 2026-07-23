@@ -6,7 +6,7 @@
 |---|---|
 | Document Owner | James Mitchell, CISO |
 | Prepared By | Lisa Chen, Compliance Manager |
-| Date | May 12, 2026 |
+| Date | June 20, 2026 |
 | Version | 1.0 |
 | Classification | Confidential |
 
@@ -66,7 +66,7 @@ Where both likelihood and impact are rated on a 1–5 scale.
 | High | 15–19 | Requires urgent treatment within 30 days |
 | Medium | 10–14 | Requires planned treatment within 90 days |
 | Low | 5–9 | Acceptable risk; monitor periodically |
-| Very Low | 1–4 | No action required |
+
 
 ---
 
@@ -74,7 +74,7 @@ Where both likelihood and impact are rated on a 1–5 scale.
 
 CloudBridge Technologies Inc. maintains a **moderate risk appetite** consistent with its position as a mature SaaS platform serving enterprise supply chain customers. The organization:
 
-- **Accepts** low and very low risks (score <10) without formal treatment, subject to annual review.
+- **Accepts** low risks (score 5-9) without formal treatment, subject to annual review.
 - **Accepts** medium risks (score 10–14) only when mitigation cost exceeds expected loss and residual risk is documented and approved by the CISO.
 - **Does not accept** high or critical risks (score ≥15) without documented treatment plans and explicit approval from the CISO and CEO.
 - **Transfers** risks where cost-effective insurance or contractual mechanisms exist (e.g., cyber liability, cloud provider SLAs).
@@ -112,7 +112,7 @@ CloudBridge's risk tolerance is influenced by its SOC 2 Type II maturity, contra
 | R-07 | Service downtime due to insufficient BC/DR | Natural disaster / technical failure | 3 | 5 | 15 | High | Multi-AZ deployment, RDS replicas, backup policy | 2 | 4.5 | 9 | Low | Mitigate |
 | R-08 | API abuse / DDoS attack on platform | External attacker | 3 | 4 | 12 | Medium | Rate limiting, WAF, CloudFront, AWS Shield | 2 | 3 | 6 | Low | Mitigate |
 | R-09 | Privilege misuse by IT administrator | Malicious insider | 3 | 4 | 12 | Medium | PAM solution, session recording, approval workflows | 2 | 4 | 8 | Low | Mitigate |
-| R-10 | Physical security breach at AWS data center | External attacker | 2 | 4 | 9 | Low | AWS shared responsibility, SOC reports, ISO certs | 1 | 4 | 4 | Very Low | Transfer |
+| R-10 | Physical security breach at AWS data center | External attacker | 2 | 4 | 9 | Low | AWS shared responsibility, SOC reports, ISO certs | 1 | 4 | 4 | Low | Transfer |
 
 ---
 
@@ -129,7 +129,7 @@ CloudBridge's risk tolerance is influenced by its SOC 2 Type II maturity, contra
 | R-07 | 15 | 9 | 6 | High → Low |
 | R-08 | 12 | 6 | 6 | Medium → Low |
 | R-09 | 12 | 8 | 4 | Medium → Low |
-| R-10 | 9 | 4 | 5 | Low → Very Low |
+| R-10 | 9 | 4 | 5 | Low |
 
 ---
 
@@ -160,7 +160,7 @@ For each identified risk, CloudBridge applies one of four treatment options:
 - **Treatment:** Mitigate
 - **Current controls:** Annual vendor risk assessments, SOC 2 report reviews, contractual SLAs
 - **Additional controls planned:** Implement continuous vendor monitoring platform, establish vendor security scorecard program, require penetration testing reports from critical vendors
-- **Target residual score:** 12
+- **Target residual score:** 14
 - **Owner:** James Mitchell, CISO
 - **Timeline:** Q1 2027
 
@@ -176,7 +176,7 @@ For each identified risk, CloudBridge applies one of four treatment options:
 - **Treatment:** Mitigate
 - **Current controls:** DLP alerts, least-privilege access, termination access reviews
 - **Additional controls planned:** Deploy UEBA solution, implement data classification labeling, establish insider threat program with cross-functional team
-- **Target residual score:** 10
+- **Target residual score:** 12
 - **Owner:** James Mitchell, CISO
 - **Timeline:** Q1 2027
 
@@ -192,7 +192,7 @@ For each identified risk, CloudBridge applies one of four treatment options:
 - **Treatment:** Mitigate
 - **Current controls:** Data mapping register, privacy notice, DPO engagement
 - **Additional controls planned:** Deploy privacy management platform, implement automated consent management, conduct DPIA for all high-risk processing
-- **Target residual score:** 8
+- **Target residual score:** 10
 - **Owner:** Lisa Chen, Compliance Manager
 - **Timeline:** Q1 2027
 
@@ -216,7 +216,7 @@ For each identified risk, CloudBridge applies one of four treatment options:
 - **Treatment:** Mitigate
 - **Current controls:** PAM solution (CyberArk), session recording, approval workflows
 - **Additional controls planned:** Implement just-in-time (JIT) privileged access, enforce separation of duties for critical systems, deploy privileged access analytics
-- **Target residual score:** 6
+- **Target residual score:** 8
 - **Owner:** Raj Patel, CTO
 - **Timeline:** Q1 2027
 
@@ -237,8 +237,7 @@ For each identified risk, CloudBridge applies one of four treatment options:
 | Critical (20–25) | 3 | 0 |
 | High (15–19) | 4 | 0 |
 | Medium (10–14) | 2 | 5 |
-| Low (5–9) | 1 | 4 |
-| Very Low (1–4) | 0 | 1 |
+| Low (1–9) | 1 | 5 |
 | **Total** | **10** | **10** |
 
 ### Risk Distribution by Category

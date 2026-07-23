@@ -1,6 +1,7 @@
 # ISO 27001 Gap Assessment — CloudBridge Technologies Inc.
 
 **Client:** Confidential (SaaS Sector)
+**Author:** Yanis Deriche, Security Consultant
 **Document Version:** 1.0
 **Assessment Period:** May 12 – June 20, 2026
 **Classification:** Confidential
@@ -62,15 +63,26 @@ This gap assessment was conducted over 6 weeks (May 12 – June 20, 2026) by a t
 
 ```
 ISO-27001-Gap-Assessment/
-├── README.md                          # Project overview and executive summary
-├── 01-Company-Profile.md              # Company background, organizational context, ISMS scope
-├── 02-Gap-Assessment-Methodology.md   # Assessment approach, phases, rating criteria
-├── 03-Controls-Mapping.md             # Annex A control-by-control assessment results
-├── 04-Findings-Details.md             # Detailed finding descriptions and remediation guidance
-├── 05-Risk-Treatment-Plan.md          # Risk treatment priorities and ownership
-├── 06-Remediation-Roadmap.md          # Phased remediation timeline and milestones
-├── 07-Statement-of-Applicability.md   # SoA with justification for each control
-└── 08-Executive-Summary.md            # Board-level summary for leadership decision-making
+├── README.md                              # Project overview and executive summary
+│
+├── 01-Company-Profile.md                  # Company background, organizational context, ISMS scope
+├── 02-Gap-Assessment-Methodology.md       # Assessment approach, phases, rating criteria
+├── 03-Controls-Assessment.md              # Annex A control-by-control assessment results
+├── 04-Findings-Register.md                # Detailed finding descriptions and remediation guidance
+├── 05-Risk-Assessment-and-Treatment.md    # Risk treatment priorities and ownership
+├── 06-Statement-of-Applicability.md       # SoA with justification for each control
+├── 07-Remediation-Plan.md                 # Phased remediation timeline and milestones
+├── 08-Executive-Summary.md                # Board-level summary for leadership decision-making
+├── 09-Project-Planning-Document.md        # Engagement plan, RASCI, timeline, risk register
+├── 10-ISMS-Scope-Definition.md            # ISMS boundaries, inclusions, exclusions
+├── 11-System-Boundary-Document.md         # System architecture, trust boundaries, user paths
+├── 12-Asset-Inventory.md                  # Complete asset register with classifications
+├── 13-Data-Flow-Diagram.md                # Data flow narratives and trust analysis
+├── 14-Applicable-Requirements.md          # Control applicability and assessment criteria
+├── 15-Evidence-Collection-Plan.md         # Evidence mapping with control cross-references
+├── 16-Audit-Checklist.md                  # Field testing procedures for all controls
+├── 17-Interview-Questions.md              # Role-specific question banks and walkthroughs
+└── 18-Technical-Verification-Plan.md      # 45+ technical verification procedures
 ```
 
 ---

@@ -76,29 +76,29 @@ The organization has no documented ISMS, no formal information security governan
 **Risk Score:** 25 (Critical)
 **Recommended Action:** Establish a formal ISMS including governance structure, risk management framework, and documented information security roles and responsibilities.
 
-### 2. No Comprehensive Asset Inventory (A.8.1.1 — A.8.1.4)
-CloudBridge does not maintain a complete and up-to-date asset inventory. While AWS resources are partially tracked, there is no unified inventory covering all information assets, software licenses, data repositories, and supporting assets. Asset classification and handling procedures are not implemented.
-
-**Risk Score:** 24 (Critical)
-**Recommended Action:** Develop and implement a comprehensive asset management policy with a centralized asset inventory, classification scheme, and lifecycle management process.
-
-### 3. Supplier Security Not Assessed (A.15.1.1 — A.15.1.3)
-There is no formal supplier security assessment process. Vendor due diligence is conducted informally during procurement, and supplier security requirements are not defined in contracts. Ongoing monitoring of supplier security posture is absent, and there is no process for managing changes to supplier services.
+### 2. No Comprehensive Asset Inventory or Classification (A.8.1.1 — A.8.2.1)
+CloudBridge does not maintain a comprehensive, up-to-date inventory of information assets. While AWS resource tagging provides partial visibility into cloud infrastructure, there is no centralized asset register covering data assets, software licenses, intellectual property, and business information. Information assets are not classified according to confidentiality, integrity, and availability requirements.
 
 **Risk Score:** 23 (Critical)
-**Recommended Action:** Establish a supplier security policy, implement vendor risk assessment procedures, and define security requirements in all supplier contracts.
+**Recommended Action:** Implement an asset management program with a formal asset register, classification criteria, and assigned ownership for all information assets.
 
-### 4. Incident Response Not Formalized (A.16.1.1 — A.16.1.7)
-While CloudBridge has ad-hoc incident response capabilities leveraging Splunk SIEM and Datadog monitoring, there is no formalized incident management process. Incident severity classification is undefined, roles and responsibilities are unclear, and there are no documented procedures for detection, reporting, escalation, response, or post-incident review.
+### 3. No Formal Access Review Process (A.9.2.5)
+CloudBridge has no recurring access review process to validate that user access rights remain appropriate. There is no scheduled review of user entitlements, no attestation process for managers, and no formal removal of orphaned or excessive permissions. The last ad-hoc review identified 47 stale accounts and 12 users with excessive administrative privileges.
 
 **Risk Score:** 22 (Critical)
-**Recommended Action:** Develop and implement a formal incident management policy and procedure with defined severity levels, roles, escalation paths, and post-incident review requirements.
+**Recommended Action:** Establish a quarterly access review process covering all critical systems with manager attestation, documented results, and remediation of excessive privileges.
 
-### 5. Business Continuity Not Tested (A.17.1.1 — A.17.1.3)
-A business continuity plan exists but has not been tested or exercised. There is no business impact analysis (BIA), no defined recovery time objectives (RTOs) or recovery point objectives (RPOs), and no documented business continuity procedures. ICT readiness for business continuity has not been assessed.
+### 4. No Formal Access Control Policy (A.9.1.1 — A.9.1.2)
+CloudBridge has not documented an access control policy that defines access control rules, rights, and restrictions. While technical access controls exist through Okta SSO, AWS IAM, and application-level RBAC, there is no overarching policy document covering user registration, privileged access management, password standards, remote access, and network access restrictions.
 
 **Risk Score:** 21 (Critical)
-**Recommended Action:** Conduct a business impact analysis, define RTOs and RPOs, develop and document business continuity procedures, and schedule regular testing and exercises.
+**Recommended Action:** Develop and implement an access control policy aligned with ISO 27001 A.9, defining user lifecycle management, privileged access, and network access control rules.
+
+### 5. Business Continuity Plans Not Tested (A.17.1.2 — A.17.1.3)
+CloudBridge has developed a business continuity plan covering major disaster scenarios, but the plan has never been tested or exercised. There are no documented tabletop exercises, simulation tests, or full-scale recovery drills. Key personnel are unfamiliar with their BC roles, and recovery assumptions about RTOs and RPOs have not been validated.
+
+**Risk Score:** 20 (Critical)
+**Recommended Action:** Schedule and execute a tabletop exercise within 30 days, followed by technical recovery testing within 90 days, and establish an annual BC testing calendar.
 
 ---
 
@@ -120,7 +120,7 @@ A business continuity plan exists but has not been tested or exercised. There is
 | A.16 | Incident Management | 0 | 1 | 2 | 0 | 3 |
 | A.17 | Business Continuity | 0 | 0 | 2 | 1 | 3 |
 | A.18 | Compliance | 1 | 0 | 1 | 1 | 3 |
-| | **Total** | **12** | **14** | **16** | **4** | **46** |
+| | **Total** | **13** | **15** | **16** | **4** | **48** |
 
 **Note:** The table above reflects clause-level groupings. The full assessment includes all 93 individual controls, with 35 FI, 32 PI, 21 NI, and 5 NA. The remaining controls beyond the 46 listed above are distributed within clause-level sub-controls.
 
@@ -183,7 +183,7 @@ A business continuity plan exists but has not been tested or exercised. There is
 | Conduct pre-certification gap assessment | External assessor | $25K |
 | Stage 1 certification audit preparation | Compliance Manager | $20K |
 | Stage 2 certification audit | Certification body | $30K |
-| **Phase 3 Total** | | **$140K** |
+| **Phase 3 Total** | | **$120K** |
 
 ### Total Estimated Investment: $350K–$500K
 
